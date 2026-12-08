@@ -58,7 +58,7 @@ def save_students(path, students: list) -> None:
 
 
 def add_student(path, student: dict) -> None:
-    """Проверить запись и дописать в конец. ★ Дубликат по fio - ValueError."""
+    """Проверить запись и дописать в конец.  Дубликат по fio - ValueError."""
     validate_student(student)
     students = load_students(path)
     for s in students:
@@ -114,7 +114,7 @@ def update_student(path, fio: str, **fields) -> bool:
 
 
 def stats(path) -> dict:
-    """★ Статистика по студентам."""
+    """ Статистика по студентам."""
     students = load_students(path)
     if not students:
         return {"count": 0, "min_gpa": None, "max_gpa": None, "avg_gpa": None,

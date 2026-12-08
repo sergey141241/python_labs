@@ -131,7 +131,7 @@ def student_from_dict(d: dict) -> dict:
 
 
 def update_student(rec: dict, **fields) -> dict:
-    """★ Новая запись с измененными полями, исходная не меняется.
+    """ Новая запись с измененными полями, исходная не меняется.
 
     s2 = update_student(s1, gpa=4.8); s1["gpa"] - прежнее значение
     """
